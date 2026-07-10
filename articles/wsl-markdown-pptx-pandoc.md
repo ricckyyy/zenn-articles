@@ -28,9 +28,28 @@ Markdown→pptx変換には主に2つの方向性があります。
 Marpは新規にスライドをデザインして作る用途に向いていますが、
 **既存のZenn記事をそのままpptx化する**という今回の目的にはpandocの方が手間がかかりません。
 
-## 解決策：pandocをsudoなしで導入する
+## 解決策：pandocを導入する
 
-### 1. ポータブル版バイナリをダウンロード
+sudoが使える環境であれば、`apt install`で入れるのが最も簡単です。
+
+```bash
+sudo apt update
+sudo apt install -y pandoc
+```
+
+sudoが使えない・使いたくない場合は、GitHub Releasesの自己完結型バイナリを
+ユーザー領域に展開する方法があります。以降ではこちらの手順を説明します。
+
+| | `apt install pandoc` | ポータブルバイナリ |
+| --- | --- | --- |
+| 必要権限 | sudo | 不要 |
+| バージョン | ディストリのリポジトリ次第（やや古いことが多い） | GitHub Releasesの最新版を選べる |
+| アップデート | `apt upgrade`で自動 | 手動で入れ替え |
+| システムへの影響 | システム全体にインストール | ユーザー領域のみ |
+
+### sudoなしでの導入手順
+
+#### 1. ポータブル版バイナリをダウンロード
 
 pandocはGitHub Releasesで自己完結型（依存ライブラリ不要）のLinuxバイナリを配布しているため、
 `apt install`せずユーザー領域に展開するだけで使えます。
@@ -42,14 +61,14 @@ curl -sL -o pandoc.tar.gz \
 tar -xzf pandoc.tar.gz --strip-components=1
 ```
 
-### 2. PATHに追加
+#### 2. PATHに追加
 
 ```bash
 echo 'export PATH="$HOME/.local/pandoc/bin:$PATH"' >> ~/.bashrc
 export PATH="$HOME/.local/pandoc/bin:$PATH"
 ```
 
-### 3. 動作確認
+#### 3. 動作確認
 
 ```bash
 pandoc --version
