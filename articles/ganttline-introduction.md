@@ -3,7 +3,7 @@ title: "Excel風に入力できるガントチャートアプリ『Ganttline』�
 emoji: "📊"
 type: "idea"
 topics: ["個人開発", "react", "typescript", "cloudflareworkers", "ガントチャート"]
-published: false
+published: true
 ---
 
 ## はじめに
