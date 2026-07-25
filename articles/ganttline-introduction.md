@@ -115,7 +115,7 @@ Excel出力はExcelJSで実装しました。グラフ描画ライブラリで�
 
 **🌐 [ganttline.csri16001.workers.dev](https://ganttline.csri16001.workers.dev)**
 
-フィードバックや「こんな機能が欲しい」があれば、この記事のコメントや [X(@nekomaru_kakeru)](https://x.com/nekomaru_kakeru) で教えてもらえるとうれしいです。
+フィードバックや「こんな機能が欲しい」があれば、この記事のコメントや[X(@nekomaru_kakeru)](https://x.com/nekomaru_kakeru)で教えてもらえるとうれしいです。
 
 ## 参考リンク
 
